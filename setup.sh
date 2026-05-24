@@ -20,7 +20,7 @@ echo "[setup] ENV_FILE=${ENV_FILE}"
 mkdir -p "$(dirname "$REPO_DIR")"
 if [ ! -d "$REPO_DIR/.git" ]; then
   echo "[setup] cloning zaocowork"
-  git clone https://github.com/ZAODEVZ/zaocowork.git "$REPO_DIR"
+  git clone https://github.com/bettercallzaal/zaocowork.git "$REPO_DIR"
 else
   echo "[setup] zaocowork already cloned, pulling latest"
   git -C "$REPO_DIR" pull --rebase
@@ -28,7 +28,8 @@ fi
 
 if [ ! -d "$ZABALGAMES_DIR/.git" ]; then
   echo "[setup] cloning zabalgames"
-  git clone https://github.com/ZAODEVZ/zabalgames.git "$ZABALGAMES_DIR"
+  git clone https://github.com/ZAODEVZ/zabalgames.git
+# (zabalgames is already transferred to ZAODEVZ; zaocowork still on bettercallzaal pending transfer) "$ZABALGAMES_DIR"
 else
   echo "[setup] zabalgames already cloned, pulling latest"
   git -C "$ZABALGAMES_DIR" pull --rebase

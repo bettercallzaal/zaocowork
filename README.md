@@ -38,12 +38,16 @@ scripts/run-dispatch.mjs --slug X
 
 ```bash
 # As the user that the cron + bot will run under (typically `zao`)
-curl -fsSL https://raw.githubusercontent.com/ZAODEVZ/zaocowork/main/setup.sh | bash
+curl -fsSL https://raw.githubusercontent.com/bettercallzaal/zaocowork/main/setup.sh | bash
 
 # Or clone first then run:
-git clone https://github.com/ZAODEVZ/zaocowork.git ~/repos/zaocowork
+git clone https://github.com/bettercallzaal/zaocowork.git ~/repos/zaocowork
 cd ~/repos/zaocowork
 ./setup.sh
+
+# NOTE: This repo lives under bettercallzaal/zaocowork pending org transfer
+# to ZAODEVZ/zaocowork. After transfer, GitHub auto-redirects so this URL
+# keeps working.
 ```
 
 Then edit `~/.zaocowork.env` to fill in:
