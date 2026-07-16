@@ -1,0 +1,13 @@
+{
+  "name": "zaocowork",
+  "version": "1.0.0",
+  "description": "VPS-side autonomous research pipeline for the ZAO ecosystem",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "test": "node --test test/**/*.test.js",
+    "dl:validate": "node vendor/dreamloops/cli/src/cli.js validate-all capsules/"
+  },
+  "keywords": ["zao", "research", "dispatch"],
+  "license": "MIT"
+}
